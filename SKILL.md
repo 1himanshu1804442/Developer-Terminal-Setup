@@ -5,7 +5,7 @@ description: Automatically transforms the user's Windows Terminal into a beautif
 
 # Cyberpunk Terminal Ricer
 
-This skill automates the complete "ricing" of Windows Terminal to create a stunning Cyberpunk + Wolf aesthetics setup.
+This skill automates the complete customization of Windows Terminal to create a stunning Cyberpunk + Wolf aesthetics setup.
 
 When the user asks to apply this setup, follow these exact steps:
 

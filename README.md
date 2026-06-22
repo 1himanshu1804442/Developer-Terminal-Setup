@@ -1,6 +1,6 @@
 # Developer Terminal Setup for Windows 🐺💻
 
-A complete, automated "ricing" setup to transform your boring Windows Terminal into a beautiful, highly-productive, cyberpunk-themed developer environment.
+A complete, automated cyberpunk setup to transform your boring Windows Terminal into a beautiful, highly-productive developer environment.
 
 ![Cyberpunk Wolf Theme Preview](resources/background.jpg)
 
