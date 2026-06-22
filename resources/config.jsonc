@@ -1,0 +1,25 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "C:\\Users\\hy180\\.config\\fastfetch\\wolf.txt",
+        "type": "file",
+        "color": {
+            "1": "magenta",
+            "2": "blue"
+        }
+    },
+    "modules": [
+        "os",
+        "uptime",
+        "cpu",
+        "memory",
+        "disk",
+        {
+            "type": "command",
+            "key": "GitHub",
+            "text": "git config --global user.name || echo 'Not logged in'"
+        },
+        "break",
+        "colors"
+    ]
+}
