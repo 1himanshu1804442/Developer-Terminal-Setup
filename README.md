@@ -2,7 +2,7 @@
 
 One-command setup for a modern Windows developer workstation featuring PowerShell 7, Fastfetch, Oh My Posh, Nerd Fonts, and a cyberpunk-themed terminal experience.
 
-![Cyberpunk Wolf Theme Preview](resources/background.jpg)
+![Cyberpunk Wolf Theme Preview](resources/preview.png)
 
 ## 🌟 Features & Tooling
 
