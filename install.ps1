@@ -6,11 +6,19 @@ winget install --id Microsoft.PowerShell --silent
 winget install --id JanDeDobbeleer.OhMyPosh --silent
 winget install --id fastfetch-cli.fastfetch --silent
 
-# Setup Fastfetch config
-Write-Host "Configuring Fastfetch & Assets..."
+# Setup Fastfetch config & download remote assets
+Write-Host "Configuring Fastfetch & Downloading Assets..."
 $ffDir = "$env:USERPROFILE\.config\fastfetch"
 if (-not (Test-Path $ffDir)) { New-Item -ItemType Directory -Force -Path $ffDir | Out-Null }
-Copy-Item -Path ".\resources\*" -Destination $ffDir -Recurse -Force
+
+$baseUrl = "https://raw.githubusercontent.com/1himanshu1804442/Developer-Terminal-Setup/master/resources"
+try {
+    Invoke-WebRequest -Uri "$baseUrl/config.jsonc" -OutFile "$ffDir\config.jsonc" -UseBasicParsing
+    Invoke-WebRequest -Uri "$baseUrl/wolf.txt" -OutFile "$ffDir\wolf.txt" -UseBasicParsing
+    Invoke-WebRequest -Uri "$baseUrl/background.jpg" -OutFile "$ffDir\background.jpg" -UseBasicParsing
+} catch {
+    Write-Host "Failed to download remote assets. If you cloned this repository locally, copy the resources folder into $ffDir manually." -ForegroundColor Yellow
+}
 
 # Setup PowerShell profile
 Write-Host "Configuring PowerShell Profile..."
