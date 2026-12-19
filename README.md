@@ -1,5 +1,8 @@
 # Developer Terminal Setup for Windows 🐺💻
 
+[![CI](https://github.com/1himanshu1804442/Developer-Terminal-Setup/actions/workflows/ci.yml/badge.svg)](https://github.com/1himanshu1804442/Developer-Terminal-Setup/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 One-command setup for a modern Windows developer workstation featuring PowerShell 7, Fastfetch, Oh My Posh, Nerd Fonts, and a cyberpunk-themed terminal experience.
 
 ![Cyberpunk Wolf Theme Preview](resources/preview.png)
@@ -44,10 +47,13 @@ If you prefer doing things by hand after cloning the repository:
 Recruiters and contributors love a clean repository. Here is how the project is structured:
 ```text
 Developer-Terminal-Setup/
+├── .github/workflows/  # CI syntax & config validation
 ├── install.ps1         # The automated PowerShell installer
 ├── SKILL.md            # Automated instructions for the Antigravity AI
+├── LICENSE             # MIT License
 ├── resources/          # Configuration assets
 │   ├── background.jpg  # The 4K Cyberpunk City wallpaper
+│   ├── preview.png     # Terminal screenshot preview
 │   ├── wolf.txt        # The custom Braille Wolf Fastfetch ASCII art
 │   └── config.jsonc    # The Fastfetch module configuration
 └── README.md           # You are reading this!
